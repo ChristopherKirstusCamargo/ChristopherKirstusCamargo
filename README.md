@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/profile-banner.svg" alt="Monochrome anime-inspired crypto nightcore banner" width="100%" />
+
+</div>
+
+<div align="center">
+
 # CHRISTOPHER KIRSTUS CAMARGO
 
 **CRYPTOGRAPHY // BLOCKCHAIN // SYSTEMS**
