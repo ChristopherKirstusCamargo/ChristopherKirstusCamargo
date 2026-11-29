@@ -18,7 +18,7 @@ Brazil-based developer focused on understanding how technology works beneath the
       <h2><a href="https://github.com/ChristopherKirstusCamargo/LockWallet">⟡ LOCK WALLET</a></h2>
       <strong>A self-custody Solana wallet for Android, built with security and user control in mind.</strong>
       <br><br>
-      Lock Wallet is a native Android project built with Kotlin and Jetpack Compose. It brings together a self-custody wallet experience, native Solana staking, and dApp connectivity through Mobile Wallet Adapter (MWA).
+      Lock Wallet is a native Android project built with Kotlin and Jetpack Compose. It brings together a self-custody wallet experience, native Solana staking.
       <br><br>
       <a href="https://github.com/ChristopherKirstusCamargo/LockWallet"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-111111?style=for-the-badge&logo=github&logoColor=white" alt="Explore Lock Wallet" /></a>
       <br><br>
