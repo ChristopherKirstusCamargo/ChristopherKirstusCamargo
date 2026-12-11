@@ -30,13 +30,9 @@ Brazil-based developer focused on understanding how technology works beneath the
   </tr>
 </table>
 
-## Also Building
-
-**[CoinPortracker](https://github.com/ChristopherKirstusCamargo/CoinPortracker)** — A read-only, watch-only cryptocurrency portfolio tracker for Android. Built with Kotlin and Jetpack Compose.
-
 ## Interests
 
-`BLOCKCHAIN` · `CRYPTOGRAPHY` · `ANDROID` · `SYSTEMS` · `NETWORKS` · `GNU/LINUX`
+`BLOCKCHAIN` · `CRYPTOGRAPHY` · `ANDROID` · `SYSTEMS` 
 
 <div align="center">
 
