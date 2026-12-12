@@ -2,6 +2,8 @@
 
 I’m a software developer based in Brazil. I build Android interfaces with **Kotlin** and **Jetpack Compose** and write native components in **Rust**. My main interests are applied cryptography and distributed systems.
 
+Find me on X as [@zharzinSol](https://x.com/zharzinSol).
+
 ## Featured project
 
 I maintain [**Lock Wallet**](https://github.com/ChristopherKirstusCamargo/LockWallet), an open-source Solana wallet for Android. It lets people manage their own keys, review transfers, and stake SOL directly from their phones.
