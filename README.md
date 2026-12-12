@@ -1,41 +1,15 @@
-<div align="center">
+# Christopher Kirstus Camargo
 
-<img src="assets/profile-banner.svg" alt="Monochrome anime-inspired crypto nightcore banner" width="100%" />
+I’m a software developer based in Brazil. I build Android interfaces with **Kotlin** and **Jetpack Compose** and write native components in **Rust**. My main interests are applied cryptography and distributed systems.
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=F2F2F2&center=true&vCenter=true&width=720&height=45&lines=CRYPTOGRAPHY+%2F%2F+BLOCKCHAIN;SYSTEMS+%2F%2F+NETWORKS;BUILD.+AUDIT.+UNDERSTAND." alt="Animated typing: cryptography, blockchain, systems and networks" /></a>
+## Featured project
 
-</div>
+I maintain [**Lock Wallet**](https://github.com/ChristopherKirstusCamargo/LockWallet), an open-source Solana wallet for Android. It lets people manage their own keys, review transfers, and stake SOL directly from their phones.
 
-## About
+[![Lock Wallet screens showing the portfolio, staking, confidential balance, transfers, and wallet unlock](https://raw.githubusercontent.com/ChristopherKirstusCamargo/LockWallet/main/docs/assets/social-preview.png)](https://github.com/ChristopherKirstusCamargo/LockWallet)
 
-Brazil-based developer focused on understanding how technology works beneath the surface. I’m interested in cryptography, distributed systems, networking, GNU/Linux, and secure software.
+### From review to signature
 
-## Featured Project
+Lock Wallet decodes the transaction on the device and shows the recipient, amount, and fees before you approve a transfer. Before signing, it compares the hash of the transaction message with the one recorded during review. If the message has changed, the wallet refuses to sign.
 
-<table>
-  <tr>
-    <td>
-      <h2><a href="https://github.com/ChristopherKirstusCamargo/LockWallet">⟡ LOCK WALLET</a></h2>
-      <strong>A self-custody Solana wallet for Android, built with security and user control in mind.</strong>
-      <br><br>
-      Lock Wallet is a native Android project built with Kotlin and Jetpack Compose. It brings together a self-custody wallet experience, native Solana staking.
-      <br><br>
-      <a href="https://github.com/ChristopherKirstusCamargo/LockWallet"><img src="https://img.shields.io/badge/EXPLORE_PROJECT-111111?style=for-the-badge&logo=github&logoColor=white" alt="Explore Lock Wallet" /></a>
-      <br><br>
-      <img src="https://img.shields.io/badge/Kotlin-111111?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Jetpack_Compose-111111?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-      <img src="https://img.shields.io/badge/Solana-111111?style=flat-square&logo=solana&logoColor=white" alt="Solana" />
-      <img src="https://img.shields.io/badge/Self--Custody-111111?style=flat-square&logo=bitcoin&logoColor=white" alt="Self custody" />
-    </td>
-  </tr>
-</table>
-
-## Interests
-
-`BLOCKCHAIN` · `CRYPTOGRAPHY` · `ANDROID` · `SYSTEMS` 
-
-<div align="center">
-
-`BUILD` · `AUDIT` · `UNDERSTAND` · `IMPROVE`
-
-</div>
+[Architecture](https://github.com/ChristopherKirstusCamargo/LockWallet/blob/main/docs/architecture.md) · [Design decisions](https://github.com/ChristopherKirstusCamargo/LockWallet/tree/main/docs/adr) · [Threat model](https://github.com/ChristopherKirstusCamargo/LockWallet/blob/main/docs/threat-model.md) · [Testing methodology](https://github.com/ChristopherKirstusCamargo/LockWallet/blob/main/docs/verification/methodology.md)
